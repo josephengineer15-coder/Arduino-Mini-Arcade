@@ -10,9 +10,9 @@ The console features a personalized startup screen, an interactive game-selectio
 
 ![Arduino Mini Arcade](IMG_20261104_172123_919.jpg)
 
-🎥 Watch the Console in Action
+## 🎥 Watch the Console in Action
 
-""Arduino Mini Arcade Demonstration" (https://img.youtube.com/vi/35jdN0cfyGU/hqdefault.jpg)" (https://youtu.be/35jdN0cfyGU)
+[![Arduino Mini Arcade Demonstration](https://img.youtube.com/vi/35jdN0cfyGU/maxresdefault.jpg)](https://youtu.be/35jdN0cfyGU)
 
 Watch the full demonstration: "Arduino Mini Arcade – YouTube" (https://youtu.be/35jdN0cfyGU)
 
