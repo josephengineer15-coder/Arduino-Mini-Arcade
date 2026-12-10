@@ -8,7 +8,7 @@ The console features a personalized startup screen, an interactive game-selectio
 
 📸 Project Showcase
 
-"Arduino Mini Arcade" (IMG_20261104_172123_919.jpg)
+![Arduino Mini Arcade](IMG_20261104_172123_919.jpg)
 
 🎥 Watch the Console in Action
 
